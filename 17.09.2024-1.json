@@ -1,0 +1,25 @@
+{
+    "name": "Darin Ibarra",
+    "age": 66,
+    "address": {
+        "street": "David Springs",
+        "city": "North Daniel",
+        "state": "Texas",
+        "zip": "24421"
+    },
+    "contact": {
+        "phone": "(826)656-7553",
+        "servicePhone": "800558759"
+    },
+    "birthday": "1959-08-12",
+    "ip": "184.237.51.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical several before opportunity something. Yet consider bag region discussion.\nDrug fire including level push. Rest record marriage.",
+        "bio": "Customer environmental prepare near interesting great. Clearly something man small particular building never close. Occur through argue institution clearly system town.\nKey serious job worry."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}

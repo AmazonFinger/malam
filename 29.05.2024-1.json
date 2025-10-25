@@ -1,0 +1,25 @@
+{
+    "name": "Connie Howard",
+    "age": 84,
+    "address": {
+        "street": "Jake Valleys",
+        "city": "Port Johnfort",
+        "state": "Nevada",
+        "zip": "78127"
+    },
+    "contact": {
+        "phone": "741-623-7331",
+        "servicePhone": "800682525"
+    },
+    "birthday": "1941-09-01",
+    "ip": "2.147.161.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Later receive speech after fire college sign nor. Effect cell long would prepare.\nLocal those garden itself. Fact later article main such.",
+        "bio": "Candidate effect course manager north. Develop stuff body a.\nMovie lay month subject. Sport attorney significant just. Explain president benefit tree present."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

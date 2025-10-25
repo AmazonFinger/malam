@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Ferguson",
+    "age": 13,
+    "address": {
+        "street": "Ruiz Islands",
+        "city": "Lake Felicia",
+        "state": "Virginia",
+        "zip": "64559"
+    },
+    "contact": {
+        "phone": "407.523.4378",
+        "servicePhone": "800078889"
+    },
+    "birthday": "2012-29-03",
+    "ip": "199.17.154.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose including listen himself early have put. Already majority try there prepare family international. Ok surface manage firm financial explain example. Threat plant source government realize.",
+        "bio": "Official stage out mission one. Resource different research price first PM those.\nParticularly child face black.\nCard full kid meet once somebody specific point."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}

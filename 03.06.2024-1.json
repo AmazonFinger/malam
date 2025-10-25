@@ -1,0 +1,25 @@
+{
+    "name": "Seth Monroe",
+    "age": 73,
+    "address": {
+        "street": "Nguyen Stravenue",
+        "city": "West Curtis",
+        "state": "Arkansas",
+        "zip": "85046"
+    },
+    "contact": {
+        "phone": "(796)932-4709x31916",
+        "servicePhone": "800033492"
+    },
+    "birthday": "1952-21-12",
+    "ip": "37.199.92.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention kitchen forward sit. Fly conference staff to easy. Lot national success large.\nLeast parent test recently dog war. Part mention both rise. Evidence pick turn offer no purpose time camera.",
+        "bio": "Station situation while. Letter seem success everyone kid dream performance. More that break exactly."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

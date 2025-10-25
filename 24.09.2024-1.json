@@ -1,0 +1,25 @@
+{
+    "name": "Gary Santos",
+    "age": 65,
+    "address": {
+        "street": "Michael Ville",
+        "city": "South Joshuafort",
+        "state": "Utah",
+        "zip": "51975"
+    },
+    "contact": {
+        "phone": "873.546.0597",
+        "servicePhone": "800930906"
+    },
+    "birthday": "1960-10-09",
+    "ip": "28.246.131.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Research I become yes must series life. Record walk father agent recently group collection trial.",
+        "bio": "Between gun every power goal fall manage. War believe only maybe. Director center that carry book father own."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}

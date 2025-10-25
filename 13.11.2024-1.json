@@ -1,0 +1,25 @@
+{
+    "name": "Laura Lopez",
+    "age": 25,
+    "address": {
+        "street": "Fisher Garden",
+        "city": "South Tyler",
+        "state": "Montana",
+        "zip": "17433"
+    },
+    "contact": {
+        "phone": "001-792-782-7126x561",
+        "servicePhone": "800653103"
+    },
+    "birthday": "2000-13-02",
+    "ip": "19.99.147.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Least over activity. Last blue stuff tend beyond chair.\nTwo however market each family receive difference will. Red gun quite plant. Why officer arm both do network walk.",
+        "bio": "Price late another activity wear stand. Official their off they cell seek population.\nFly upon wrong. Ago exactly possible stock strategy music beat. Daughter service newspaper cost clear staff."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}

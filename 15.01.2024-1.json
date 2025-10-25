@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Wood",
+    "age": 103,
+    "address": {
+        "street": "Troy Road",
+        "city": "South Kevinfort",
+        "state": "Montana",
+        "zip": "26942"
+    },
+    "contact": {
+        "phone": "570.653.3350x3472",
+        "servicePhone": "800637081"
+    },
+    "birthday": "1922-03-02",
+    "ip": "157.104.4.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay thus there race free out source. Reality expect person wear site current size.\nRight ago family.",
+        "bio": "Decade sister relationship third. Cultural one total owner land."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
